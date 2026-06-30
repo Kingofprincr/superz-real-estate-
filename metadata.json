@@ -1,0 +1,6 @@
+{
+  "name": "Superz Real Estate",
+  "description": "A luxury and modern real estate platform designed with Natural Tones, featuring interactive listings, agent dashboards, visit scheduling, and inquiry management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
